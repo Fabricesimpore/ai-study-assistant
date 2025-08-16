@@ -1,0 +1,24 @@
+{
+  "name": "ai-study-assistant",
+  "version": "1.0.0",
+  "description": "Build an AI-powered study assistant for students\n\n**AI Learning Insights Applied:**\n• User-centric design: Ensure the product is designed with the user in mind, making it as easy as possible for them to achieve their goals.\n• Continual testing and improvement: Regularly test the product with real users and use their feedback to make improvements.\n• Differentiate the product: Find a unique selling point that differentiates the product from competitors.\n\n**Warning Signals to Monitor:**\n⚠️ Low user engagement: If users are not frequently using the tool, it may suggest that it's not meeting their needs or there are usability issues.\n⚠️ High churn rate: If users sign up but then quickly stop using the service, it could indicate dissatisfaction.\n⚠️ Negative feedback: If users are consistently giving negative feedback or reviews, it's a clear sign that improvements need to be made.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "jest"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "@stripe/stripe-js": "^2.0.0",
+    "stripe": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
